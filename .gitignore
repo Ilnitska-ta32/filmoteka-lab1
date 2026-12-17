@@ -1,0 +1,9 @@
+/vendor/
+/var/
+/__pycache__/
+**/__pycache__/
+.venv/
+.env
+.env.local
+*.py[cod]
+.DS_Store

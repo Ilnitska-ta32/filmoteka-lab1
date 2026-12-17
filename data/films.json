@@ -1,0 +1,11 @@
+[
+    {"id": 1, "title": "Початок", "director": "Крістофер Нолан", "year": 2010, "genre": "Фантастика", "available": true},
+    {"id": 2, "title": "Інтерстеллар", "director": "Крістофер Нолан", "year": 2014, "genre": "Фантастика", "available": false},
+    {"id": 3, "title": "Темний лицар", "director": "Крістофер Нолан", "year": 2008, "genre": "Бойовик", "available": true},
+    {"id": 4, "title": "Престиж", "director": "Крістофер Нолан", "year": 2006, "genre": "Трилер", "available": true},
+    {"id": 5, "title": "Кримінальне чтиво", "director": "Квентін Тарантіно", "year": 1994, "genre": "Кримінал", "available": true},
+    {"id": 6, "title": "Джанго вільний", "director": "Квентін Тарантіно", "year": 2012, "genre": "Вестерн", "available": false},
+    {"id": 7, "title": "Безславні виродки", "director": "Квентін Тарантіно", "year": 2009, "genre": "Воєнний", "available": true},
+    {"id": 8, "title": "Прибуття", "director": "Дені Вільнев", "year": 2016, "genre": "Фантастика", "available": true},
+    {"id": 9, "title": "Дюна", "director": "Дені Вільнев", "year": 2021, "genre": "Фантастика", "available": false} ]
+    
